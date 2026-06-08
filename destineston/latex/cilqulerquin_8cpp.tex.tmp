@@ -1,0 +1,37 @@
+\doxysection{cilqulerquin.\+cpp File Reference}
+\hypertarget{cilqulerquin_8cpp}{}\label{cilqulerquin_8cpp}\index{cilqulerquin.cpp@{cilqulerquin.cpp}}
+{\ttfamily \#include $<$iostream$>$}\newline
+Include dependency graph for cilqulerquin.\+cpp\+:
+% FIG 0
+\doxysubsubsection*{Classes}
+\begin{DoxyCompactItemize}
+\item 
+class \mbox{\hyperlink{class_queues}{Queues}}
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+int \mbox{\hyperlink{cilqulerquin_8cpp_ae66f6b31b5ad750f1fe042a706a4e3d4}{main}} ()
+\begin{DoxyCompactList}\small\item\em method utama untuk menjalankan program \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\label{doc-func-members}
+\Hypertarget{cilqulerquin_8cpp_doc-func-members}
+\doxysubsection{Function Documentation}
+\Hypertarget{cilqulerquin_8cpp_ae66f6b31b5ad750f1fe042a706a4e3d4}\index{cilqulerquin.cpp@{cilqulerquin.cpp}!main@{main}}
+\index{main@{main}!cilqulerquin.cpp@{cilqulerquin.cpp}}
+\doxysubsubsection{\texorpdfstring{main()}{main()}}
+{\footnotesize\ttfamily \label{cilqulerquin_8cpp_ae66f6b31b5ad750f1fe042a706a4e3d4} 
+int main (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+method utama untuk menjalankan program 
+
+\begin{DoxyReturn}{Returns}
+int 
+\end{DoxyReturn}
+\texorpdfstring{$<$}{<} objek untuk menggunakan member yang ada pada class queue
+
+\texorpdfstring{$<$}{<} variabel ch untuk menyimpan pilihan pada menu yang diberikanHere is the call graph for this function\+:
+% FIG 1
